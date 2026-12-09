@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="260" viewBox="0 0 1600 260" role="img" aria-labelledby="title desc">
+<title id="title">MNL-NOX footer — discipline and precision</title>
+<desc id="desc">Static dark crimson technical footer with an abstract blade crest and closing motto.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090d"/><stop offset=".55" stop-color="#14151c"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#bfc4ce" stroke-opacity=".055"/></pattern>
+  <linearGradient id="red"><stop stop-color="#6d0c22"/><stop offset=".5" stop-color="#e12b4e"/><stop offset="1" stop-color="#6d0c22"/></linearGradient>
+</defs>
+<rect width="1600" height="260" fill="url(#bg)"/><rect width="1600" height="260" fill="url(#grid)"/>
+<path d="M0 30H1600" stroke="url(#red)" stroke-width="3"/>
+<path d="M120 130H570M1030 130H1480" stroke="#aeb4c0" stroke-opacity=".28"/>
+<g transform="translate(800 120)">
+  <circle r="62" fill="none" stroke="#b81738" stroke-opacity=".65" stroke-width="2"/>
+  <circle r="48" fill="none" stroke="#d8dce4" stroke-opacity=".25" stroke-dasharray="2 7"/>
+  <path d="M0-43L7 10L0 28L-7 10Z" fill="#e1e4ea"/>
+  <path d="M-22 28H22L16 35H-16Z" fill="#b81738"/>
+</g>
+<g fill="#e8eaf0" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+  <text x="800" y="218" font-size="17" letter-spacing="6">DISCIPLINE · PRECISION · CURIOSITY</text>
+</g>
+<text x="800" y="76" fill="#d65a70" font-family="monospace" font-size="13" letter-spacing="5" text-anchor="middle">END OF TRANSMISSION / MNL-NOX</text>
+<rect x="1" y="1" width="1598" height="258" fill="none" stroke="#555b66" stroke-opacity=".5"/>
+</svg>
