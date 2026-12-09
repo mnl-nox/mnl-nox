@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="t d">
+<title id="t">MNL-NOX — Signal footer</title><desc id="d">Abstract cyan network signal over a dark technical grid.</desc>
+<defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#071018"/><stop offset="1" stop-color="#030609"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8da4ad" stroke-opacity=".10"/></pattern><filter id="f"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<rect width="1200" height="220" fill="url(#b)"/><rect width="1200" height="220" fill="url(#g)"/>
+<g fill="none" stroke="#00e5c3" stroke-width="2" opacity=".7"><path d="M0 150C130 70 200 210 330 125S520 60 600 115 770 205 890 120 1070 70 1200 145"/><path d="M0 168C130 88 200 228 330 143S520 78 600 133 770 223 890 138 1070 88 1200 163" opacity=".35"/></g>
+<path d="M0 150C130 70 200 210 330 125S520 60 600 115 770 205 890 120 1070 70 1200 145" stroke="#00e5c3" stroke-width="9" opacity=".18" filter="url(#f)" fill="none"/>
+<g fill="#00e5c3"><circle cx="330" cy="125" r="4"/><circle cx="600" cy="115" r="4"/><circle cx="890" cy="120" r="4"/></g>
+<g font-family="monospace" fill="#a6b8bd" font-size="12" letter-spacing="3"><text x="600" y="195" text-anchor="middle">END OF TRANSMISSION  //  MNL-NOX</text></g>
+</svg>
