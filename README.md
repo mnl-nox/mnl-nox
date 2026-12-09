@@ -97,8 +97,8 @@
 <h2 align="center">Contact</h2>
 
 <p align="center">
-  <a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/INSTAGRAM-00BFA5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/GMAIL-00BFA5?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://mnl-nox.github.io/mnl-nox/"><img src="https://img.shields.io/badge/PORTFOLIO-00BFA5?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00BFA5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/LINKEDIN-00BFA5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/mnl-nox"><img src="https://img.shields.io/badge/GITHUB-00BFA5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
