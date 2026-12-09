@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">MNL-NOX — Systems Engineering</title><desc id="d">Dark technical banner with a monochrome city silhouette and cyan signal traces.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080c12"/><stop offset=".55" stop-color="#111923"/><stop offset="1" stop-color="#071b20"/></linearGradient>
+ <linearGradient id="glow"><stop stop-color="#00e5c3" stop-opacity="0"/><stop offset=".5" stop-color="#00e5c3"/><stop offset="1" stop-color="#00e5c3" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8da4ad" stroke-opacity=".10" stroke-width="1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#grid)"/>
+<path d="M0 245L50 225 85 238 115 175 145 232 185 205 220 239 250 190 290 240 330 215 365 245 410 218 445 246 490 205 530 240 570 215 610 246 650 220 700 248 740 208 780 242 820 220 860 245 900 200 945 245 990 215 1035 245 1080 210 1120 240 1160 205 1200 235V300H0Z" fill="#03070b" opacity=".82"/>
+<path d="M0 260H1200" stroke="#00e5c3" stroke-opacity=".45"/>
+<path d="M0 260C170 238 230 276 380 252S650 242 790 260 1030 235 1200 252" stroke="#00e5c3" stroke-width="2" fill="none" opacity=".65"/>
+<path d="M720 0V300M735 0V300" stroke="#00e5c3" stroke-opacity=".12"/>
+<circle cx="900" cy="145" r="90" fill="#00e5c3" opacity=".06" filter="url(#blur)"/>
+<g fill="none" stroke="#00e5c3" stroke-width="1.5" opacity=".65"><path d="M790 70h90l20 20h90"/><path d="M850 210h60l22-22h120"/><path d="M1020 55v36l-18 18v38"/><circle cx="790" cy="70" r="3" fill="#00e5c3"/><circle cx="1050" cy="188" r="3" fill="#00e5c3"/></g>
+<g font-family="monospace"><text x="78" y="118" fill="#e9f1f3" font-size="54" font-weight="700" letter-spacing="3">MNL-NOX</text><text x="82" y="158" fill="#00e5c3" font-size="18" letter-spacing="3">SYSTEMS PROGRAMMING  /  LINUX  /  SECURITY</text><text x="82" y="198" fill="#a8b7bd" font-size="14" letter-spacing="2">BUILD · DEBUG · UNDERSTAND</text><text x="1118" y="278" fill="#66818a" font-size="10" text-anchor="end">PROFILE // 001</text></g>
+<path d="M78 220H620" stroke="url(#glow)" stroke-width="2"/>
+</svg>
