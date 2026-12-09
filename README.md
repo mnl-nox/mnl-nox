@@ -1,151 +1,96 @@
-<p align="center">
-  <img src="./assets/img/nox-underground-banner.svg" alt="MNL-NOX — systems, software and open source" width="100%" />
-</p>
+# Manoel E. S. S.
 
-<h1 align="center">Manoel E. S. S.</h1>
-<p align="center"><strong>Computer Science · Systems Programming · Linux · Open Source</strong></p>
+**Computer Science · Systems Programming · Linux · Open Source**
 
-<p align="center"><img src="./assets/img/nox-anime-ghost.svg" width="100%" alt="NOX — mascote espectral em pixel art anime" /></p>
-
-<p align="center">
-  <a href="https://mnl-nox.github.io/mnl-nox/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:ghostnether82@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/mnl-nox">GitHub</a>
-</p>
+[Portfolio](https://mnl-nox.github.io/mnl-nox/) · [LinkedIn](https://www.linkedin.com/in/manoel-e-s-s-042691426/) · [Email](mailto:ghostnether82@gmail.com) · [GitHub](https://github.com/mnl-nox)
 
 ---
 
-## About
+## Profile
 
-I am an Information Systems student also pursuing a degree in Systems Analysis and Development, with independent studies in computer science and software engineering.
+Information Systems student and Systems Analysis and Development student, with independent studies in computer science and software engineering.
 
-My interests are centered on understanding software close to the machine: C programming, Linux, computer architecture, operating systems, debugging, networking and the engineering practices behind reliable tools.
+Focused on understanding software close to the machine: C, Linux, computer architecture, operating systems, debugging, networking and secure software development.
 
-I value clear documentation, deliberate experimentation, reproducible tests and learning by building.
+Approach: first principles, implementation, reproducible experiments, clear documentation and continuous validation.
 
-## Independent Computer Science Study
+## Technical focus
 
-Alongside formal education, I maintain an independent Computer Science study path focused on fundamentals and implementation: logic and mathematics, algorithms and data structures, C programming, computer architecture, operating systems, networks, web technologies and cybersecurity.
-
-The goal is to understand systems from first principles, validate concepts through practical experiments, and document the results in public projects.
-
-## Current focus
-
-- Systems programming in C and Linux
-- Computer architecture, memory, processes and operating-system fundamentals
-- Data structures, algorithms and software design
-- Networking, web security and defensive security labs
-- Testing, debugging, static analysis and maintainable open-source projects
+- **Systems:** C programming, Linux, processes, memory, filesystems and computer architecture
+- **Software engineering:** algorithms, data structures, software design, testing and maintainability
+- **Infrastructure:** networking, TCP/IP, HTTP, DNS and system diagnostics
+- **Security:** vulnerability analysis, traffic inspection, Linux hardening and authorized security labs
+- **Engineering practice:** debugging, static analysis, CI/CD and reproducible builds
 
 ## Selected projects
 
-| Project | Description | Technologies |
+| Project | Overview | Stack |
 |---|---|---|
-| [CPU Reader](https://github.com/mnl-nox/cpu-reader) | Linux CPU and system monitor, with terminal and GTK4 interfaces | C99, Linux, GTK4 |
-| [File Manager](https://github.com/mnl-nox/file-manager) | File-management project and systems programming practice | See repository |
-| [BinLab](https://github.com/mnl-nox/BinLab) | Low-level programming experiments and utilities | See repository |
-| [simpleBash](https://github.com/mnl-nox/simpleBash) | Shell scripting experiments | Bash |
+| [CPU Reader](https://github.com/mnl-nox/cpu-reader) | Linux CPU and system monitor with terminal and GTK4 interfaces | C99 · Linux · GTK4 |
+| [File Manager](https://github.com/mnl-nox/file-manager) | File manager and systems programming project | C · Linux |
+| [BinLab](https://github.com/mnl-nox/BinLab) | Low-level programming experiments and binary utilities | See repository |
+| [simpleBash](https://github.com/mnl-nox/simpleBash) | Shell/command interpreter built for low-level study | C · Assembly |
 
-[Browse all repositories →](https://github.com/mnl-nox?tab=repositories)
+[All repositories](https://github.com/mnl-nox?tab=repositories)
 
 ## Languages
 
-<p><img src="./assets/img/banner-languages.svg" alt="Languages — mnl-nox" width="100%"></p>
-
-**Core practice:** C, Bash, Python, HTML, CSS and JavaScript.
-
+**Core practice:** C, Bash, Python, HTML, CSS and JavaScript.  
 **Study and exploration:** C++, Assembly, C#, TypeScript, SQL, Rust, Go and Java.
 
-These labels describe areas of practice and study, not formal proficiency or certification. The language distribution below is calculated from code in public GitHub repositories; it is not a skills ranking.
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,cs,js,ts,html,css,rust,go,java,linux,debian,git,github&theme=dark" alt="Languages and platforms in the study stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,cs,js,ts,html,css,rust,go,java&theme=dark" alt="Programming languages" />
 </p>
 
-## Most Used Languages
+### Most used languages
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=12&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages — public GitHub repositories"
-    width="100%"
-  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=12&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true" alt="Most used languages in public repositories" width="100%" />
 </p>
 
-<sub>GitHub language statistics represent code volume and repository distribution in public, non-forked repositories. They do not measure skill, study time or contributions to other people's repositories.</sub>
+<sub>Language distribution reflects code volume in public, non-forked repositories. It is not a measure of proficiency, study time or contributions to external repositories.</sub>
 
-## Technologies & Engineering
+## Technologies
 
-<p><img src="./assets/img/banner-technologies.svg" alt="Technologies — mnl-nox" width="100%"></p>
-
-**Operating systems & systems:** GNU/Linux, Debian, x86_64, computer architecture, memory, processes, filesystems, `/proc` and `/sys`.
-
-**Compilers & build systems:** GCC, Clang, GNU Binutils, Make, CMake.
-
-**Debugging & observability:** GDB, Valgrind, AddressSanitizer, UndefinedBehaviorSanitizer, strace, ltrace and perf.
-
-**Development workflow:** Git, GitHub, GitHub Actions, CLI, documentation, unit testing, static analysis, CI/CD and reproducible builds.
-
-**Web & networking:** HTML, CSS, JavaScript, TCP/IP, HTTP, DNS and network diagnostics.
-
-**Security study toolbox:** Nmap, Wireshark, Burp Suite Community, OWASP ZAP and Ghidra are included as tools for controlled labs, learning and authorized testing. Their presence here is not a claim of professional certification or production experience.
-
-## Engineering Toolbox
+- **Operating systems:** GNU/Linux, Debian, x86_64, /proc, /sys
+- **Compilers & build:** GCC, Clang, GNU Binutils, Make, CMake
+- **Debugging & observability:** GDB, Valgrind, AddressSanitizer, UndefinedBehaviorSanitizer, strace, ltrace, perf
+- **Development workflow:** Git, GitHub, GitHub Actions, CLI, unit testing, static analysis, CI/CD
+- **Web & networking:** HTML, CSS, JavaScript, TCP/IP, HTTP, DNS
+- **Security lab:** Nmap, Wireshark, Burp Suite Community, OWASP ZAP, Ghidra
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,debian,bash,git,github,cmake,docker,nginx,sqlite,postgres,vscode,vim&theme=dark" alt="Engineering tools and platforms" />
 </p>
 
-Tool icons are a visual index of the engineering ecosystem being studied. For the verified project-specific toolchain, consult each repository's build files and documentation.
+Tooling listed here represents technologies used or studied. Project-specific dependencies and verified toolchains are documented in each repository. Security tools are used for learning, controlled labs and explicitly authorized testing; their presence does not imply certification or production experience.
 
-## NOX Trophy Hall
-
-A visual record of GitHub achievements and public contribution activity. Trophy cards are generated from GitHub profile data and may update asynchronously.
+## GitHub activity
 
 <p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4"
-    alt="NOX Trophy Hall — GitHub profile achievements"
-    width="100%"
-  />
+  <img src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" alt="GitHub profile achievements" width="100%" />
 </p>
 
 ### Daily contribution streak
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=mnl-nox&theme=tokyonight&hide_border=true&locale=en"
-    alt="GitHub daily contribution streak, current streak and longest streak"
-    width="100%"
-  />
+  <img src="https://streak-stats.demolab.com/?user=mnl-nox&theme=transparent&hide_border=true&locale=en" alt="Current and longest GitHub contribution streak" width="100%" />
 </p>
 
-<sub>Streak metrics follow GitHub's public contribution graph. Contributions can be delayed by GitHub processing, and private activity appears only according to the account's contribution-visibility settings.</sub>
+<sub>Streak data follows GitHub's public contribution graph. Updates may be delayed; private activity is included only according to account visibility settings.</sub>
 
-## Reliability & Site Engineering
+## Site reliability
 
-The portfolio is a static GitHub Pages site. Reliability work prioritizes low operational complexity: version-controlled changes, automated HTML and link checks, responsive regression review, accessible motion, and clear separation between first-party assets and optional third-party widgets.
+This portfolio is a static GitHub Pages site. Its reliability priorities are low operational complexity, version-controlled changes, automated HTML and link checks, responsive validation, accessible motion and separation of first-party content from optional third-party widgets.
 
-External statistics are non-critical. If a third-party card is unavailable, navigation, project links and core profile content remain usable.
+External statistics are non-critical. If a provider is unavailable, profile content and repository navigation remain accessible.
 
-## Security & Hacking Lab
+## Security research
 
-<p><img src="./assets/img/banner-security.svg" alt="Security Lab — mnl-nox" width="100%"></p>
+Study areas include network discovery, service enumeration, web security, vulnerability analysis, traffic inspection, Linux hardening, digital forensics and defensive testing.
 
-Study areas: network discovery, service enumeration, web security, vulnerability analysis, traffic inspection, Linux hardening, digital forensics and defensive testing in authorized environments.
-
-All security testing is restricted to systems owned by the operator or covered by explicit authorization. Tool familiarity and lab notes should be documented in the relevant project rather than inferred from a badge.
+All testing is limited to systems owned by the operator or covered by explicit authorization.
 
 ---
 
-<p align="center">
-  <img src="./assets/img/nox-anime-ghost.svg" width="220" alt="NOX — mascote espectral" />
-</p>
-
-<p align="center">
-  <sub>Build carefully. Understand deeply. Share what you learn.</sub>
-</p>
+<sub>Build carefully. Understand deeply. Share what you learn.</sub>
