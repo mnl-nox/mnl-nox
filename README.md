@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/img/nox-soul-reaper-header.svg" width="100%" alt="MNL-NOX — animated crimson spirit-blade systems header" />
+  <img src="./assets/img/nox-soul-reaper-header.svg" width="100%" alt="MNL-NOX — static crimson spirit-blade systems banner" />
 </p>
 
 <h1 align="center">Manoel E. S. S.</h1>
@@ -16,10 +16,10 @@
 
 Information Systems and Systems Analysis & Development student focused on low-level software, Linux, computer architecture, operating systems, networking and secure development. I learn through implementation, debugging and reproducible experiments.
 
-### Focus
+### ⚔️ Focus
 C · Linux · Computer Architecture · Operating Systems · Algorithms · Networking · Cybersecurity · Software Engineering
 
-### Selected projects
+### Projects
 | Project | Description | Stack |
 |---|---|---|
 | [CPU Reader](https://github.com/mnl-nox/cpu-reader) | Linux CPU and system monitor (CLI/GTK4) | C99 · Linux · GTK4 |
@@ -37,39 +37,43 @@ C · Linux · Computer Architecture · Operating Systems · Algorithms · Networ
   <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,cs,js,ts,html,css,rust,go,java&theme=dark" alt="Programming languages" />
 </p>
 
-### Most used languages
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=12&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true" alt="Most used languages in public repositories" />
-</p>
-<sub>Based on code volume in public, non-forked repositories; not a measure of proficiency.</sub>
+### Engineering toolkit
+| Systems & build | Debugging & analysis |
+|---|---|
+| GNU/Linux · Debian · x86_64 · GCC · Clang · Binutils · Make · CMake | GDB · Valgrind · ASan · UBSan · strace · ltrace · perf |
 
-### Engineering stack
-- **Systems:** GNU/Linux, Debian, x86_64, processes, memory, filesystems, /proc, /sys
-- **Build:** GCC, Clang, GNU Binutils, Make, CMake
-- **Debug & analysis:** GDB, Valgrind, ASan, UBSan, strace, ltrace, perf
-- **Workflow:** Git, GitHub Actions, CLI, testing, static analysis, CI/CD
-- **Web & network:** TCP/IP, HTTP, DNS, HTML, CSS, JavaScript
-- **Security lab:** Nmap, Wireshark, Burp Suite Community, OWASP ZAP, Ghidra
+| Workflow & delivery | Web, network & security lab |
+|---|---|
+| Git · GitHub Actions · CLI · Testing · Static analysis · CI/CD | TCP/IP · HTTP · DNS · Nmap · Wireshark · Burp Suite Community · OWASP ZAP · Ghidra |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,debian,bash,git,github,cmake,docker,nginx,sqlite,postgres,vscode,vim&theme=dark" alt="Tools and platforms" />
 </p>
 <sub>Technologies include tools used or studied. Security testing is restricted to owned systems, controlled labs and explicitly authorized environments.</sub>
 
-### GitHub activity
+### GitHub analytics
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Most used languages</b><br/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true" alt="Most used languages in public repositories" />
+    </td>
+    <td align="center" width="50%">
+      <b>Contribution streak</b><br/>
+      <img src="https://streak-stats.demolab.com/?user=mnl-nox&theme=transparent&hide_border=true&locale=en" alt="Current and longest GitHub contribution streak" />
+    </td>
+  </tr>
+</table>
+<sub>Language metrics reflect code volume in public, non-forked repositories, not proficiency. Streak data follows GitHub's public contribution graph and may be delayed.</sub>
+
+### Achievements
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=6&margin-h=6&column=4" alt="GitHub achievements" />
+  <img src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" alt="GitHub achievements" />
 </p>
 
-**Daily contribution streak**
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mnl-nox&theme=transparent&hide_border=true&locale=en" alt="Current and longest GitHub contribution streak" />
+  <img src="./assets/img/slime-familiar.gif" width="54" alt="NOX slime familiar" />
 </p>
-<sub>Streak metrics follow GitHub's public contribution graph and may be delayed.</sub>
-
----
-
 <p align="center">
-  <img src="./assets/img/slime-familiar.gif" width="58" alt="NOX animated slime mascot" /><br/>
-  <sub>静かに鍛え、深く理解し、確実に構築する。 ✦</sub>
+  <img src="./assets/img/nox-soul-reaper-footer.svg" width="100%" alt="MNL-NOX static crimson technical footer" />
 </p>
