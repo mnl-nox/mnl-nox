@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/img/slime-familiar.gif" width="88" alt="Animated NOX slime mascot" />
+  <img src="./assets/img/nox-spirit-blade.svg" width="190" alt="NOX animated spirit-blade emblem" />
 </p>
 
 <h1 align="center">Manoel E. S. S.</h1>
@@ -10,6 +10,8 @@
   <a href="mailto:ghostnether82@gmail.com">Email</a> ·
   <a href="https://github.com/mnl-nox">GitHub</a>
 </p>
+
+<p align="center"><sub>静寂の中で、深く理解し、正確に構築する。</sub></p>
 
 ---
 
@@ -68,4 +70,4 @@ C · Linux · Computer Architecture · Operating Systems · Algorithms · Networ
 
 ---
 
-<p align="center"><sub>Build carefully. Understand deeply. Share what you learn. ✦</sub></p>
+<p align="center"><sub>静かに鍛え、深く理解し、確実に構築する。 ✦</sub></p>
