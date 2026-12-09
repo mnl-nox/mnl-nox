@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+<title id="title">MNL-NOX — terminal footer</title>
+<desc id="desc">Minimal dark terminal-inspired footer with a cyan signal line and abstract data traces.</desc>
+<defs>
+ <linearGradient id="bg" x2="1"><stop stop-color="#080c12"/><stop offset=".5" stop-color="#121b24"/><stop offset="1" stop-color="#080c12"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91a4b5" opacity=".2"/></pattern>
+ <linearGradient id="line"><stop stop-color="#00d9b5" stop-opacity="0"/><stop offset=".5" stop-color="#00d9b5"/><stop offset="1" stop-color="#00d9b5" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="180" rx="12" fill="url(#bg)"/>
+<rect width="1200" height="180" rx="12" fill="url(#dots)"/>
+<g fill="none" stroke="#00d9b5" stroke-opacity=".38">
+ <path d="M0 95H180l40-28 42 56 55-56 45 28h170l55-45 48 90 55-45h180l45-28 48 56 52-28h225"/>
+ <path d="M0 120H120l30-18 30 18h180l30-18 30 18h260l30-18 30 18h200l30-18 30 18h170" stroke-opacity=".2"/>
+</g>
+<path d="M0 90H1200" stroke="url(#line)" stroke-width="2"/>
+<g font-family="monospace" fill="#aab7c3">
+ <text x="48" y="55" font-size="13" letter-spacing="3">MNL-NOX / END OF FILE</text>
+ <text x="48" y="145" font-size="12" letter-spacing="2" fill="#00d9b5">[ SYSTEMS THINKING · PRACTICAL ENGINEERING · CONTINUOUS LEARNING ]</text>
+ <text x="1150" y="55" text-anchor="end" font-size="12">0x00 — 0xFF</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="179" rx="11" fill="none" stroke="#8796a5" stroke-opacity=".5"/>
+</svg>
