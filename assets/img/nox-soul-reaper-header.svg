@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">MNL-NOX — Systems with soul</title>
+<desc id="desc">Original anime-inspired technical banner: monochrome atmosphere, crimson energy, a stylized blade and a subtle animated spiritual-pressure ring.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090d"/><stop offset=".55" stop-color="#11131a"/><stop offset="1" stop-color="#09090d"/></linearGradient>
+  <linearGradient id="blade" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#cbd0d9"/><stop offset="1" stop-color="#6e7581"/></linearGradient>
+  <radialGradient id="pressure"><stop stop-color="#d61f3c" stop-opacity=".24"/><stop offset=".65" stop-color="#d61f3c" stop-opacity=".07"/><stop offset="1" stop-color="#d61f3c" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#aeb4c0" stroke-opacity=".07"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1280" height="420" fill="url(#bg)"/><rect width="1280" height="420" fill="url(#grid)"/>
+<path d="M0 330H310l42-42h190M1280 84h-180l-34 34h-80" fill="none" stroke="#d61f3c" stroke-opacity=".65"/>
+<circle cx="1010" cy="205" r="185" fill="url(#pressure)" filter="url(#blur)"/>
+<g transform="translate(1000 205)">
+  <circle r="142" fill="none" stroke="#d61f3c" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="3 12"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/></circle>
+  <circle r="118" fill="none" stroke="#d9dce3" stroke-opacity=".18" stroke-dasharray="1 8"/>
+  <circle r="92" fill="none" stroke="#d61f3c" stroke-opacity=".5"><animate attributeName="r" values="88;104;88" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".22;.72;.22" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<!-- Original abstract blade motif -->
+<g transform="translate(1010 202) rotate(28)" opacity=".88">
+  <path d="M0-174 L9-22 L0 6 L-9-22Z" fill="url(#blade)"/>
+  <path d="M-29 8H29L22 17H-22Z" fill="#d61f3c"/>
+  <path d="M0 18V82" stroke="#d9dce3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M-13 82H13" stroke="#d61f3c" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g fill="#e9eaf0" font-family="Arial,Helvetica,sans-serif">
+  <text x="86" y="104" font-size="13" letter-spacing="5" fill="#e05a70">INDEPENDENT SYSTEMS ENGINEERING</text>
+  <text x="80" y="194" font-size="76" font-weight="700" letter-spacing="-3">MNL-NOX</text>
+  <text x="86" y="238" font-size="19" letter-spacing="3" fill="#c4c8d1">CODE · SYSTEMS · RESEARCH</text>
+</g>
+<path d="M86 266H350" stroke="#d61f3c" stroke-width="3"/>
+<g fill="#9da3af" font-family="monospace" font-size="12" letter-spacing="2">
+  <text x="86" y="303">C / LINUX / ARCHITECTURE / SECURITY</text>
+  <text x="86" y="366" fill="#d65a70">DISCIPLINE IS THE SHARPEST TOOL.</text>
+  <text x="1190" y="382" text-anchor="end">SOUL / SYS-001</text>
+</g>
+<circle cx="354" cy="266" r="4" fill="#e05a70"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<rect x=".5" y=".5" width="1279" height="419" fill="none" stroke="#525761" stroke-opacity=".55"/>
+</svg>
