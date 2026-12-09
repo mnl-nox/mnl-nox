@@ -3,79 +3,139 @@
 </p>
 
 <p align="center">
-  <a href="https://mnl-nox.github.io/mnl-nox/"><img src="https://img.shields.io/badge/PORTFOLIO-00BFA5?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/LINKEDIN-00BFA5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00BFA5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/mnl-nox"><img src="https://img.shields.io/badge/GITHUB-00BFA5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<h2 align="center">About Me</h2>
-
-<p align="center">
-  Information Systems and Systems Analysis & Development student focused on low-level software, Linux, computer architecture, operating systems, networking and secure development.<br/>
-  I learn by building, debugging, testing and documenting reproducible experiments.
+  <a href="https://mnl-nox.github.io/mnl-nox/"><img src="https://img.shields.io/badge/PORTFOLIO-00C9A7?style=for-the-badge&logo=firefoxbrowser&logoColor=07111A" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/LINKEDIN-00C9A7?style=for-the-badge&logo=linkedin&logoColor=07111A" alt="LinkedIn" /></a>
+  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-00C9A7?style=for-the-badge&logo=gmail&logoColor=07111A" alt="Email" /></a>
+  <a href="https://github.com/mnl-nox"><img src="https://img.shields.io/badge/GITHUB-00C9A7?style=for-the-badge&logo=github&logoColor=07111A" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  <b>Current focus</b><br/>
-  C / Systems Programming · Linux · Computer Architecture · Networking · Cybersecurity
+  <img src="https://img.shields.io/badge/EARLY--CAREER%20DEVELOPER-111923?style=flat-square&labelColor=111923" alt="Early-career developer" />
+  <img src="https://img.shields.io/badge/FOCUS-SYSTEMS%20%26%20SOFTWARE-111923?style=flat-square&labelColor=111923" alt="Systems and software focus" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-111923?style=flat-square&labelColor=111923" alt="Open to collaboration" />
 </p>
 
-<h2 align="center">Languages and Activity</h2>
+<h2 align="center">01 / The person behind the code</h2>
+
+<p align="center">
+  I'm Manoel, an Information Systems and Systems Analysis & Development student, and an early-career developer drawn to the layers most people never see: processes, memory, filesystems, operating systems and the boundaries between software and hardware.
+</p>
+<p align="center">
+  I turn curiosity into working software. I enjoy starting from first principles, exploring how things fail, debugging the cause and improving the implementation. My current direction is systems programming, Linux and secure software engineering.
+</p>
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <b>Most Used Languages</b><br/><br/>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&title_color=00BFA5&text_color=c9d1d9" alt="Most used languages" />
+    <td width="50%" valign="top">
+      <h3>What drives me</h3>
+      <ul>
+        <li>Understand the mechanism, not just the API.</li>
+        <li>Build small, testable tools that solve real problems.</li>
+        <li>Make software more reliable, observable and maintainable.</li>
+        <li>Learn in public and contribute through documented projects.</li>
+      </ul>
     </td>
-    <td align="center" width="50%">
-      <b>Contribution Streak</b><br/><br/>
-      <img src="https://streak-stats.demolab.com/?user=mnl-nox&theme=transparent&hide_border=true&ring=00BFA5&fire=00BFA5&currStreakLabel=00BFA5&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+    <td width="50%" valign="top">
+      <h3>Current direction</h3>
+      <ul>
+        <li>Systems programming with C and POSIX.</li>
+        <li>Linux internals, computer architecture and networking.</li>
+        <li>Testing, debugging, hardening and CI workflows.</li>
+        <li>Security research in controlled and authorized labs.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">02 / Selected work</h2>
+
+<p align="center"><sub>Real repositories · implementation details · documented limitations</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mnl-nox/cpu-reader">CPU Reader</a></h3>
+      <p><b>C99 · Linux · Systems diagnostics</b></p>
+      <p>A C99 library and diagnostic tools that read CPU information from Linux <code>/proc</code> and <code>/sys</code>. Includes status-aware metric reporting, sampling contexts, tests, sanitizers, hardening and Debian packaging.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C99-00599C?style=flat-square&logo=c&logoColor=white" alt="C99" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
+        <img src="https://img.shields.io/badge/GTK4-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GTK4" />
+        <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+        <img src="https://img.shields.io/badge/BETA-946200?style=flat-square" alt="Beta" />
+      </p>
+      <p><a href="https://github.com/mnl-nox/cpu-reader/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/doc/README.md">Technical docs</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/SECURITY.md">Security</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mnl-nox/BinLab">BinLab</a></h3>
+      <p><b>Python · React · TypeScript · Binary analysis</b></p>
+      <p>A learning lab for number-base conversion, bitwise logic, binary and Intel HEX inspection, and low-level experiments. Combines a Python CLI/desktop core with an evolving React + TypeScript web interface.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+        <img src="https://img.shields.io/badge/v0.3.2-00A884?style=flat-square" alt="Version 0.3.2" />
+      </p>
+      <p><a href="https://github.com/mnl-nox/BinLab/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/BinLab/blob/main/docs/ROADMAP.md">Roadmap</a> · <a href="https://github.com/mnl-nox/BinLab/blob/main/SECURITY.md">Security</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mnl-nox/file-manager">File Manager</a></h3>
+      <p><b>C11 · POSIX · Filesystem operations</b></p>
+      <p>A terminal file manager built to explore filesystem APIs, command parsing, application boundaries and resource ownership. Includes a replaceable filesystem port, POSIX adapter, tests and documented security constraints.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" alt="C11" />
+        <img src="https://img.shields.io/badge/POSIX-444444?style=flat-square&logo=linux&logoColor=white" alt="POSIX" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
+        <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+        <img src="https://img.shields.io/badge/MIT-168F65?style=flat-square" alt="MIT license" />
+      </p>
+      <p><a href="https://github.com/mnl-nox/file-manager/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/file-manager/blob/main/doc/README.md">Documentation</a> · <a href="https://github.com/mnl-nox/file-manager/blob/main/SECURITY.md">Security</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mnl-nox/simpleBash">simpleBash / Nox Shell</a></h3>
+      <p><b>C11 · Shell fundamentals · Linux</b></p>
+      <p>A small shell project for learning command interpretation, parsing, built-ins, environment variables and process-oriented systems programming. The current README documents 12 built-in commands.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" alt="C11" />
+        <img src="https://img.shields.io/badge/GNU%20Make-555555?style=flat-square&logo=gnu&logoColor=white" alt="GNU Make" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
+        <img src="https://img.shields.io/badge/Version-1.0.0-00A884?style=flat-square" alt="Version 1.0.0" />
+      </p>
+      <p><a href="https://github.com/mnl-nox/simpleBash/blob/main/doc/README.md">Project documentation</a></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mnl-nox&show_icons=true&hide_border=true&theme=transparent&title_color=00BFA5&icon_color=00BFA5&text_color=c9d1d9&include_all_commits=true" alt="GitHub profile statistics" />
+  <a href="https://github.com/mnl-nox?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-00C9A7?style=for-the-badge&logo=github&logoColor=07111A" alt="Explore all projects" /></a>
 </p>
 
+<h2 align="center">03 / Languages & technologies</h2>
+
+<p align="center"><b>Hands-on focus</b></p>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" alt="GitHub achievements" />
+  <img src="https://skillicons.dev/icons?i=c,python,bash,linux,debian,git,github,cmake,docker,gtk&theme=dark" alt="C, Python, Bash, Linux, Debian, Git, GitHub, CMake, Docker and GTK" />
 </p>
 
-<p align="center"><sub>Language metrics represent code volume in public, non-forked repositories, not proficiency. Contribution data follows GitHub's public activity graph and may be delayed.</sub></p>
-
-<h2 align="center">Projects</h2>
-
-| Project | Description | Stack |
-|---|---|---|
-| [CPU Reader](https://github.com/mnl-nox/cpu-reader) | Linux CPU and system monitor (CLI/GTK4) | C99 · Linux · GTK4 |
-| [File Manager](https://github.com/mnl-nox/file-manager) | File-management and systems programming | See repository |
-| [BinLab](https://github.com/mnl-nox/BinLab) | Low-level programming experiments | See repository |
-| [simpleBash](https://github.com/mnl-nox/simpleBash) | Shell scripting experiments | Bash |
-
+<p align="center"><b>Web & application development</b></p>
 <p align="center">
-  <a href="https://github.com/mnl-nox?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-00BFA5?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,sqlite,postgres&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, SQLite and PostgreSQL" />
 </p>
 
-<h2 align="center">Languages and Technologies</h2>
-
-<p align="center"><b>Core practice</b></p>
+<p align="center"><b>Exploring</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,bash,python,html,css,js&theme=dark" alt="C, Bash, Python, HTML, CSS and JavaScript" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,rust,go,java&theme=dark" alt="C++, C sharp, Rust, Go and Java" />
+  <br/><img src="https://img.shields.io/badge/ASSEMBLY-555555?style=flat-square&logo=gnu&logoColor=white" alt="Assembly" />
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-<p align="center"><b>Currently exploring</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,ts,rust,go,java&theme=dark" alt="C++, C sharp, TypeScript, Rust, Go and Java" />
-  <br/>Assembly · SQL
-</p>
-
-<h2 align="center">Systems, Software and Tools</h2>
+<h2 align="center">04 / Engineering toolkit</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,git,github,cmake,docker,nginx,sqlite,postgres,vim,vscode&theme=dark" alt="Linux, Debian, Ubuntu, Git, GitHub, CMake, Docker, Nginx, SQLite, PostgreSQL, Vim and VS Code" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,git,github,cmake,docker,nginx,sqlite,postgres,vim,vscode&theme=dark" alt="Linux, Debian, Git, GitHub, CMake, Docker, Nginx, SQLite, PostgreSQL, Vim and VS Code" />
 </p>
 
 <p align="center">
@@ -83,26 +143,52 @@
   <img src="https://img.shields.io/badge/Clang-555555?style=flat-square&logo=llvm&logoColor=white" alt="Clang" />
   <img src="https://img.shields.io/badge/GDB-555555?style=flat-square&logo=gnu&logoColor=white" alt="GDB" />
   <img src="https://img.shields.io/badge/Valgrind-555555?style=flat-square&logo=linux&logoColor=white" alt="Valgrind" />
+  <img src="https://img.shields.io/badge/ASan%20%2F%20UBSan-555555?style=flat-square&logo=llvm&logoColor=white" alt="AddressSanitizer and UndefinedBehaviorSanitizer" />
+  <img src="https://img.shields.io/badge/strace%20%2F%20ltrace-555555?style=flat-square&logo=linux&logoColor=white" alt="strace and ltrace" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
   <img src="https://img.shields.io/badge/Nmap-555555?style=flat-square&logo=linux&logoColor=white" alt="Nmap" />
   <img src="https://img.shields.io/badge/Ghidra-555555?style=flat-square&logo=gnu&logoColor=white" alt="Ghidra" />
   <img src="https://img.shields.io/badge/Burp%20Suite-555555?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/OWASP%20ZAP-555555?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-  <img src="https://img.shields.io/badge/Make-555555?style=flat-square&logo=gnu&logoColor=white" alt="GNU Make" />
-  <img src="https://img.shields.io/badge/Binutils-555555?style=flat-square&logo=linux&logoColor=white" alt="GNU Binutils" />
 </p>
 
-<p align="center"><sub>Technologies include tools used or studied. Security testing is restricted to owned systems, controlled labs and explicitly authorized environments.</sub></p>
+<p align="center"><sub>Stack labels describe tools used or currently studied; they are not a claim of equal proficiency. Security work is limited to owned systems, controlled labs and explicitly authorized environments.</sub></p>
 
-<h2 align="center">Contact</h2>
+<h2 align="center">05 / GitHub activity</h2>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Most Used Languages</b><br/><br/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&title_color=00C9A7&text_color=c9d1d9" alt="Most used languages in public repositories" />
+    </td>
+    <td align="center" width="50%">
+      <b>Contribution Streak</b><br/><br/>
+      <img src="https://streak-stats.demolab.com/?user=mnl-nox&theme=transparent&hide_border=true&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://mnl-nox.github.io/mnl-nox/"><img src="https://img.shields.io/badge/PORTFOLIO-00BFA5?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00BFA5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/LINKEDIN-00BFA5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/mnl-nox"><img src="https://img.shields.io/badge/GITHUB-00BFA5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=mnl-nox&show_icons=true&hide_border=true&theme=transparent&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9&include_all_commits=true" alt="GitHub profile statistics" />
 </p>
 
 <p align="center">
-  <img src="./assets/img/nox-terminal-footer.svg" width="100%" alt="MNL-NOX terminal footer" />
+  <img src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" alt="GitHub profile trophies" />
+</p>
+
+<p align="center"><sub>GitHub metrics are generated by external services and may be delayed. Language share reflects public repository code volume, not skill level.</sub></p>
+
+<h2 align="center">06 / Let's build something</h2>
+
+<p align="center">
+  I'm interested in learning from strong engineering teams, contributing to useful products and taking on challenging junior-level opportunities in software and systems engineering.
+</p>
+<p align="center">
+  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-00C9A7?style=for-the-badge&logo=gmail&logoColor=07111A" alt="Contact me" /></a>
+  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1B75BB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/img/nox-terminal-footer.svg" width="100%" alt="MNL-NOX — build, break, learn, improve" />
 </p>
