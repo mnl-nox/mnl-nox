@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="112" viewBox="0 0 220 112" role="img" aria-labelledby="title desc">
+<title id="title">NOX spirit blade emblem</title>
+<desc id="desc">Original minimal animated emblem inspired by supernatural sword aesthetics.</desc>
+<defs>
+  <linearGradient id="blade" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M110 12 L110 93" stroke="url(#blade)" stroke-width="3" filter="url(#glow)">
+    <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M98 70 L122 70 M103 76 L117 76" stroke="#c4b5fd" stroke-width="3"/>
+  <path d="M110 14 L104 30 L110 25 L116 30 Z" fill="#e0f2fe" stroke="#67e8f9" stroke-width="1.2">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M78 48 Q110 18 142 48" stroke="#64748b" stroke-width="1" opacity=".7"/>
+  <path d="M84 55 Q110 32 136 55" stroke="#8b5cf6" stroke-width="1.2" opacity=".8">
+    <animate attributeName="opacity" values=".25;.9;.25" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="110" cy="54" r="34" stroke="#334155" stroke-width="1" stroke-dasharray="2 7">
+    <animateTransform attributeName="transform" type="rotate" from="0 110 54" to="360 110 54" dur="24s" repeatCount="indefinite"/>
+  </circle>
+</g>
+<text x="110" y="106" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8" letter-spacing="3">NOX // SPIRIT SYSTEMS</text>
+</svg>
