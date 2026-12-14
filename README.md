@@ -49,14 +49,14 @@
 
 <h2 align="center">02 / Selected work</h2>
 
-<p align="center"><sub>Real repositories · implementation details · documented limitations</sub></p>
+<p align="center"><sub>Featured repositories · current project scope · implementation details</sub></p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mnl-nox/cpu-reader">CPU Reader</a></h3>
-      <p><b>C99 · Linux · Systems diagnostics</b></p>
-      <p>A C99 library and diagnostic tools that read CPU information from Linux <code>/proc</code> and <code>/sys</code>. Includes status-aware metric reporting, sampling contexts, tests, sanitizers, hardening and Debian packaging.</p>
+      <p><b>C99 · Linux · System observability</b></p>
+      <p>A local Linux observability library and toolkit. Includes CPU metrics, system telemetry, process inspection, terminal and GTK4 monitors, diagnostic reports, tests, sanitizers and Debian packaging. Public telemetry and process APIs remain in beta.</p>
       <p>
         <img src="https://img.shields.io/badge/C99-00599C?style=flat-square&logo=c&logoColor=white" alt="C99" />
         <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
@@ -64,27 +64,12 @@
         <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
         <img src="https://img.shields.io/badge/BETA-946200?style=flat-square" alt="Beta" />
       </p>
-      <p><a href="https://github.com/mnl-nox/cpu-reader/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/doc/README.md">Technical docs</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/SECURITY.md">Security</a></p>
+      <p><a href="https://github.com/mnl-nox/cpu-reader/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/doc/README.md">Documentation</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/SECURITY.md">Security</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mnl-nox/BinLab">BinLab</a></h3>
-      <p><b>Python · React · TypeScript · Binary analysis</b></p>
-      <p>A learning lab for number-base conversion, bitwise logic, binary and Intel HEX inspection, and low-level experiments. Combines a Python CLI/desktop core with an evolving React + TypeScript web interface.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
-        <img src="https://img.shields.io/badge/v0.3.2-00A884?style=flat-square" alt="Version 0.3.2" />
-      </p>
-      <p><a href="https://github.com/mnl-nox/BinLab/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/BinLab/blob/main/docs/ROADMAP.md">Roadmap</a> · <a href="https://github.com/mnl-nox/BinLab/blob/main/SECURITY.md">Security</a></p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mnl-nox/file-manager">File Manager</a></h3>
-      <p><b>C11 · POSIX · Filesystem operations</b></p>
-      <p>A terminal file manager built to explore filesystem APIs, command parsing, application boundaries and resource ownership. Includes a replaceable filesystem port, POSIX adapter, tests and documented security constraints.</p>
+      <p><b>C11 · POSIX · Linux filesystem</b></p>
+      <p>A terminal file manager built to study filesystem APIs, command parsing, resource ownership and application boundaries. Includes a replaceable filesystem port, POSIX adapter, automated tests and documented security limitations. It is not a filesystem sandbox.</p>
       <p>
         <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" alt="C11" />
         <img src="https://img.shields.io/badge/POSIX-444444?style=flat-square&logo=linux&logoColor=white" alt="POSIX" />
@@ -94,17 +79,32 @@
       </p>
       <p><a href="https://github.com/mnl-nox/file-manager/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/file-manager/blob/main/doc/README.md">Documentation</a> · <a href="https://github.com/mnl-nox/file-manager/blob/main/SECURITY.md">Security</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mnl-nox/simpleBash">simpleBash / Nox Shell</a></h3>
-      <p><b>C11 · Shell fundamentals · Linux</b></p>
-      <p>A small shell project for learning command interpretation, parsing, built-ins, environment variables and process-oriented systems programming. The current README documents 12 built-in commands.</p>
+      <p><b>C11 · Shell implementation · Linux</b></p>
+      <p>A small command interpreter written in C for studying shell fundamentals, parsing, built-ins, environment variables and process-oriented systems programming. The documented implementation includes 12 built-in commands.</p>
       <p>
         <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" alt="C11" />
+        <img src="https://img.shields.io/badge/Assembly-555555?style=flat-square&logo=gnu&logoColor=white" alt="Assembly" />
         <img src="https://img.shields.io/badge/GNU%20Make-555555?style=flat-square&logo=gnu&logoColor=white" alt="GNU Make" />
         <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-        <img src="https://img.shields.io/badge/Version-1.0.0-00A884?style=flat-square" alt="Version 1.0.0" />
       </p>
       <p><a href="https://github.com/mnl-nox/simpleBash/blob/main/doc/README.md">Project documentation</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mnl-nox/product_manager">Product Manager</a></h3>
+      <p><b>Python · Web · Desktop · Docker</b></p>
+      <p>An operational management application covering products, customers, inventory, purchasing, sales, finance and data export. Includes a web interface, desktop/PWA distribution, role-based access, JSON API and Docker Compose deployment with persistent storage.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+        <img src="https://img.shields.io/badge/MIT-168F65?style=flat-square" alt="MIT license" />
+      </p>
+      <p><a href="https://github.com/mnl-nox/product_manager/releases">Releases</a> · <a href="https://github.com/mnl-nox/product_manager/wiki">Wiki</a> · <a href="https://github.com/mnl-nox/product_manager/blob/main/SECURITY.md">Security</a></p>
     </td>
   </tr>
 </table>
