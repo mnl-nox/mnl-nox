@@ -14,7 +14,7 @@ class SiteAudit(HTMLParser):
         self.ids = set()
         self.duplicates = []
         self.anchors = []
-        self.local_assets = []
+        self.local_files = []
         self.external_blank = []
         self.inline_handlers = []
         self.javascript_urls = []
@@ -39,11 +39,11 @@ class SiteAudit(HTMLParser):
                     self.javascript_urls.append(value)
                 if value.lower().startswith("http://"):
                     self.insecure_urls.append(value)
+                parsed = urlsplit(value)
                 if value.startswith("#"):
                     self.anchors.append(value[1:])
-                parsed = urlsplit(value)
-                if name == "src" and not parsed.scheme and not parsed.netloc and parsed.path:
-                    self.local_assets.append(parsed.path)
+                elif not parsed.scheme and not parsed.netloc and parsed.path:
+                    self.local_files.append(parsed.path)
 
         if tag == "a" and attrs.get("target", "").lower() == "_blank":
             rel = set(attrs.get("rel", "").lower().split())
@@ -88,12 +88,12 @@ def main():
     if audit.referrer != "strict-origin-when-cross-origin":
         errors.append("Referrer-Policy meta ausente ou permissiva")
 
-    for asset in audit.local_assets:
-        path = (ROOT / asset).resolve()
+    for relative in audit.local_files:
+        path = (ROOT / relative).resolve()
         if ROOT.resolve() not in path.parents and path != ROOT.resolve():
-            errors.append(f"Asset tenta sair da raiz do site: {asset}")
+            errors.append(f"Referência local tenta sair da raiz do site: {relative}")
         elif not path.is_file():
-            errors.append(f"Asset local não encontrado: {asset}")
+            errors.append(f"Arquivo local referenciado não encontrado: {relative}")
 
     if errors:
         print("FALHA NA VALIDAÇÃO DO SITE:")
@@ -101,7 +101,7 @@ def main():
             print(f" - {error}")
         return 1
 
-    print(f"OK: {len(audit.ids)} IDs únicos; {len(audit.local_assets)} assets locais; baseline de segurança validada.")
+    print(f"OK: {len(audit.ids)} IDs únicos; {len(audit.local_files)} arquivos locais; baseline de segurança validada.")
     return 0
 
 if __name__ == "__main__":
