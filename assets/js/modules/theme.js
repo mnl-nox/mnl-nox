@@ -17,16 +17,17 @@ export function initTheme() {
   const root = document.documentElement;
   const toggle = document.getElementById('themeToggle');
   const themeColorMeta = document.getElementById('themeColorMeta');
+
   const apply = (theme) => {
+    const light = theme === 'light';
     root.dataset.theme = theme;
     if (toggle) {
-      const light = theme === 'light';
-      toggle.innerHTML = light ? '☾ <span>TEMA ESCURO</span>' : '☼ <span>TEMA CLARO</span>';
+      toggle.textContent = light ? '☾ TEMA ESCURO' : '☼ TEMA CLARO';
       toggle.setAttribute('aria-label', light ? 'Ativar tema escuro' : 'Ativar tema claro');
       toggle.setAttribute('aria-pressed', String(light));
       toggle.title = light ? 'Ativar tema escuro' : 'Ativar tema claro';
     }
-    themeColorMeta?.setAttribute('content', theme === 'light' ? '#f4f6f8' : '#090914');
+    themeColorMeta?.setAttribute('content', light ? '#f7f8f6' : '#101411');
   };
 
   apply(readStoredTheme() ?? getPreferredTheme());
