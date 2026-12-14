@@ -154,7 +154,76 @@
 
 <p align="center"><sub>Stack labels describe tools used or currently studied; they are not a claim of equal proficiency. Security work is limited to owned systems, controlled labs and explicitly authorized environments.</sub></p>
 
-<h2 align="center">05 / GitHub activity</h2>
+
+<h2 align="center">04 / Containers, virtualization & infrastructure</h2>
+
+<p align="center"><b>Container ecosystem</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" />
+  <img src="https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white" alt="Podman" />
+  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/OCI%20Images-4169E1?style=flat-square&logo=opencontainersinitiative&logoColor=white" alt="OCI Images" />
+</p>
+
+<p align="center"><b>Virtualization & Linux environments</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/KVM-555555?style=flat-square&logo=linux&logoColor=white" alt="KVM" />
+  <img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white" alt="QEMU" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+</p>
+
+<p align="center">
+  <sub>Containers, virtual machines and Linux distributions for reproducible development, infrastructure experiments and isolated security labs.</sub>
+</p>
+
+<h2 align="center">05 / Networking & security</h2>
+
+<p align="center"><b>Networking fundamentals & protocols</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TCP%2FIP-0078D4?style=flat-square&logo=cisco&logoColor=white" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/DNS-00599C?style=flat-square&logo=cloudflare&logoColor=white" alt="DNS" />
+  <img src="https://img.shields.io/badge/DHCP-4169E1?style=flat-square" alt="DHCP" />
+  <img src="https://img.shields.io/badge/HTTP%20%2F%20HTTPS-00A884?style=flat-square&logo=letsencrypt&logoColor=white" alt="HTTP and HTTPS" />
+  <img src="https://img.shields.io/badge/SSH-222222?style=flat-square&logo=openssh&logoColor=white" alt="SSH" />
+  <img src="https://img.shields.io/badge/VLAN-555555?style=flat-square&logo=cisco&logoColor=white" alt="VLAN" />
+  <img src="https://img.shields.io/badge/VPN-555555?style=flat-square&logo=wireguard&logoColor=white" alt="VPN" />
+  <img src="https://img.shields.io/badge/IPv4%20%2F%20IPv6-1679A7?style=flat-square" alt="IPv4 and IPv6" />
+</p>
+
+<p align="center"><b>Network analysis, diagnostics & security tools</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=linux&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/tcpdump-555555?style=flat-square&logo=linux&logoColor=white" alt="tcpdump" />
+  <img src="https://img.shields.io/badge/Netcat-555555?style=flat-square&logo=linux&logoColor=white" alt="Netcat" />
+  <img src="https://img.shields.io/badge/Traceroute-555555?style=flat-square&logo=linux&logoColor=white" alt="Traceroute" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-555555?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-555555?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/Ghidra-555555?style=flat-square&logo=gnu&logoColor=white" alt="Ghidra" />
+</p>
+
+<p align="center"><sub>Areas of study: packet capture and analysis, service discovery, name resolution, routing, firewall policy, segmentation, web security and vulnerability assessment. Testing is restricted to owned systems, controlled labs and explicitly authorized targets.</sub></p>
+
+<h2 align="center">06 / Infrastructure & engineering practices</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git- F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/CI%2FCD-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux CLI" />
+  <img src="https://img.shields.io/badge/Shell%20Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell scripting" />
+  <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" alt="YAML" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/SSH%20%2F%20TLS-555555?style=flat-square&logo=linux&logoColor=white" alt="SSH and TLS" />
+</p>
+
+<p align="center"><sub>Engineering practices: reproducible environments, service isolation, configuration management, logging, troubleshooting, automated checks and secure-by-default workflows.</sub></p>
+
+
+<h2 align="center">07 / GitHub activity</h2>
 
 <table>
   <tr>
