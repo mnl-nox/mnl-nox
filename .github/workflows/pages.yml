@@ -1,12 +1,10 @@
-name: Deploy portfolio to GitHub Pages
+name: Validate and deploy portfolio
 
 on:
   push:
     branches: ["main"]
-    paths:
-      - "index.html"
-      - "assets/**"
-      - ".nojekyll"
+  pull_request:
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -19,7 +17,17 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Validate static site and security baseline
+        run: python3 scripts/validate_site.py
+
   deploy:
+    if: github.event_name != 'pull_request'
+    needs: validate
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
