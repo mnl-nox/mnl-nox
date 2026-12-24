@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+<title id="title">MNL-NOX monogram</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d7b0"/><stop offset="1" stop-color="#63e6ff"/></linearGradient></defs>
+<rect x="4" y="4" width="152" height="152" rx="26" fill="#0b131c" stroke="#496273" stroke-width="2"/>
+<path d="M35 119V41h18l54 78V41h18v78h-18L53 41v78Z" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="128" cy="119" r="5" fill="#00d7b0"/>
+</svg>
