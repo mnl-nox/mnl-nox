@@ -3,88 +3,66 @@
 </p>
 
 <p align="center">
-  <a href="https://mnl-nox.github.io/mnl-nox/">PORTFOLIO</a> ·
-  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/">LINKEDIN</a> ·
-  <a href="mailto:ghostnether82@gmail.com">EMAIL</a> ·
-  <a href="https://github.com/mnl-nox">GITHUB</a>
+  <a href="https://mnl-nox.github.io/mnl-nox/"><img src="https://img.shields.io/badge/PORTFOLIO-0B1720?style=for-the-badge&logo=firefoxbrowser&logoColor=63E6FF" alt="Portfolio" /></a>
+  <a href="https://github.com/mnl-nox?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0B1720?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Repositories" /></a>
+  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/LINKEDIN-0B1720?style=for-the-badge&logo=linkedin&logoColor=63E6FF" alt="LinkedIn" /></a>
+  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1720?style=for-the-badge&logo=maildotru&logoColor=63E6FF" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <strong>SYSTEMS ENGINEERING · SOFTWARE ARCHITECTURE · SECURITY · PRODUCT</strong>
-</p>
-
-<p align="center">
-  <a href="#english">EN</a> · <a href="#português">PT-BR</a>
+  <strong>SYSTEMS ENGINEERING · SOFTWARE DEVELOPMENT · LINUX · SECURITY</strong>
 </p>
 
 ---
 
-<a id="english"></a>
-## English
+## About
 
-I'm Manoel, an Information Systems and Systems Analysis & Development student and an early-career developer focused on **systems programming, Linux and software engineering**.
+I'm Manoel, an Information Systems and Systems Analysis & Development student focused on **systems programming, Linux and practical software engineering**.
 
-I build practical projects to understand how software works beneath the interface—from processes, memory and filesystems to APIs, applications and deployment. My long-term direction combines technical engineering, research and product strategy.
+I build projects to understand how software works beneath the interface — from processes, memory and filesystems to command interpreters, APIs and applications. My approach is hands-on: study the fundamentals, implement, test, debug and document.
 
-### Selected projects
-
-| Project | Description |
-| --- | --- |
-| [CPU Reader](https://github.com/mnl-nox/cpu-reader) | C99/Linux system observability, CPU telemetry, process inspection and monitoring tools. Public APIs are in beta. |
-| [File Manager](https://github.com/mnl-nox/file-manager) | C11/POSIX terminal file manager exploring filesystem operations and resource handling. Not a filesystem sandbox. |
-| [Nox Shell](https://github.com/mnl-nox/simpleBash) | A small C11 command interpreter for learning parsing, built-ins and process interaction. |
-| [Product Manager](https://github.com/mnl-nox/product_manager) | Python business application with web interface, JSON API, role-based access and Docker deployment. |
-
-### Technical focus
-
-- **Languages:** C, Python, Bash, JavaScript.
-- **Systems:** Linux, Debian, POSIX, processes and filesystems.
-- **Engineering:** Git, testing, debugging, GCC, Clang, GDB, sanitizers and CI.
-- **Applications:** HTML, CSS, SQLite, Docker and GTK.
-- **Exploring:** C++, Rust, Go, Assembly, networking, virtualization and security tooling.
-
-### Working principles
-
-Understand the system, define constraints, implement incrementally, test assumptions, document limitations and validate the result. Security testing is restricted to owned systems, controlled labs and explicitly authorized environments.
-
-**Current status:** learning and building in public. Technology lists describe areas of use or study, not certifications or equal proficiency.
-
-[All repositories](https://github.com/mnl-nox?tab=repositories) · [Portfolio](https://mnl-nox.github.io/mnl-nox/)
-
----
-
-<a id="português"></a>
-## Português
-
-Sou Manoel, estudante de Sistemas de Informação e Análise e Desenvolvimento de Sistemas, desenvolvedor em início de carreira com foco em **programação de sistemas, Linux e engenharia de software**.
-
-Desenvolvo projetos práticos para compreender o funcionamento do software além da interface — de processos, memória e sistemas de arquivos a APIs, aplicações e implantação. Minha direção de longo prazo combina engenharia técnica, pesquisa e estratégia de produto.
-
-### Projetos em destaque
-
-| Projeto | Descrição |
-| --- | --- |
-| [CPU Reader](https://github.com/mnl-nox/cpu-reader) | Observabilidade de sistemas Linux em C99, telemetria de CPU, inspeção de processos e ferramentas de monitoramento. APIs públicas em beta. |
-| [File Manager](https://github.com/mnl-nox/file-manager) | Gerenciador de arquivos em terminal com C11/POSIX, explorando operações de filesystem e gerenciamento de recursos. Não é um sandbox. |
-| [Nox Shell](https://github.com/mnl-nox/simpleBash) | Interpretador de comandos compacto em C11 para estudar parsing, comandos internos e interação com processos. |
-| [Product Manager](https://github.com/mnl-nox/product_manager) | Aplicação de gestão em Python com interface web, API JSON, controle de acesso por papéis e implantação Docker. |
-
-### Foco técnico
-
-- **Linguagens:** C, Python, Bash e JavaScript.
-- **Sistemas:** Linux, Debian, POSIX, processos e sistemas de arquivos.
-- **Engenharia:** Git, testes, depuração, GCC, Clang, GDB, sanitizers e CI.
-- **Aplicações:** HTML, CSS, SQLite, Docker e GTK.
-- **Em exploração:** C++, Rust, Go, Assembly, redes, virtualização e ferramentas de segurança.
-
-### Princípios de trabalho
-
-Compreender o sistema, definir restrições, implementar por etapas, testar hipóteses, documentar limitações e validar resultados. Testes de segurança são realizados apenas em sistemas próprios, laboratórios controlados e ambientes com autorização explícita.
-
-**Status atual:** aprendendo e desenvolvendo projetos publicamente. As tecnologias listadas representam áreas de uso ou estudo, não certificações nem proficiência equivalente.
-
-[Todos os repositórios](https://github.com/mnl-nox?tab=repositories) · [Portfólio](https://mnl-nox.github.io/mnl-nox/)
+## Technology
 
 <p align="center">
-  <img src="./assets/img/nox-terminal-footer.svg" width="100%" alt="MNL-NOX — build, break, learn, improve" />
+  <img src="https://skillicons.dev/icons?i=c,python,bash,linux,git,github,docker,sqlite,html,css,js&theme=dark" alt="Technology icons: C, Python, Bash, Linux, Git, GitHub, Docker, SQLite, HTML, CSS and JavaScript" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-Systems%20Programming-00599C?style=flat-square&logo=c&logoColor=white" alt="C — Systems Programming" />
+  <img src="https://img.shields.io/badge/Linux-Debian%20%2F%20POSIX-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux — Debian and POSIX" />
+  <img src="https://img.shields.io/badge/Testing-Debugging%20%2F%20Sanitizers-168B75?style=flat-square" alt="Testing, debugging and sanitizers" />
+  <img src="https://img.shields.io/badge/Workflow-Git%20%2F%20CI-30363D?style=flat-square&logo=githubactions&logoColor=white" alt="Git and CI workflow" />
+</p>
+
+**Core areas:** C, Python, Bash, Linux, POSIX, processes, filesystems, Git, testing and debugging.
+
+**Also working with:** JavaScript, HTML, CSS, SQLite, Docker and GTK.
+
+**Currently exploring:** C++, Rust, Go, Assembly, networking, virtualization and security engineering.
+
+## Selected projects
+
+| Project | Stack | Overview |
+| --- | --- | --- |
+| [CPU Reader](https://github.com/mnl-nox/cpu-reader) | ![C](https://img.shields.io/badge/C99-00599C?style=flat-square&logo=c&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111) | Linux system observability, CPU telemetry, process inspection and monitoring tools. Public APIs are in beta. |
+| [File Manager](https://github.com/mnl-nox/file-manager) | ![C](https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white) ![POSIX](https://img.shields.io/badge/POSIX-34495E?style=flat-square) | Terminal file manager focused on filesystem operations and resource handling. Not a filesystem sandbox. |
+| [Nox Shell](https://github.com/mnl-nox/simpleBash) | ![C](https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111) | Small command interpreter for studying parsing, built-ins and process interaction. |
+| [Product Manager](https://github.com/mnl-nox/product_manager) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | Business application with web interface, JSON API, role-based access and Docker deployment. |
+
+## Engineering principles
+
+- **Understand first:** identify system behavior, constraints and failure modes.
+- **Build incrementally:** prefer small, inspectable implementations.
+- **Verify:** test assumptions, investigate errors and validate changes.
+- **Document honestly:** state scope, limitations and current maturity.
+- **Practice responsibly:** security testing only on owned systems, controlled labs or explicitly authorized environments.
+
+## Current direction
+
+Learning and building in public, with a growing focus on low-level programming, Linux internals, software architecture and security.
+
+<sub>Technology badges indicate areas of use or study, not certifications or equal levels of proficiency.</sub>
+
+<p align="center">
+  <img src="./assets/img/nox-terminal-footer.svg" width="100%" alt="MNL-NOX — Observe, understand, build, verify" />
 </p>
