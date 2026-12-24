@@ -1,30 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">MNL-NOX — Curious by design, precise by engineering</title>
-<desc id="desc">A dark technical skyline and circuit-inspired banner with cyan signal traces and a bold systems engineering identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">MNL-NOX — Systems, Software and Security</title>
+<desc id="desc">A custom dark technical banner with a geometric NOX monogram, circuit paths and systems engineering typography.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070b11"/><stop offset=".52" stop-color="#14212b"/><stop offset="1" stop-color="#080d13"/></linearGradient>
- <linearGradient id="cyan"><stop stop-color="#00e5c0" stop-opacity="0"/><stop offset=".5" stop-color="#00e5c0"/><stop offset="1" stop-color="#00e5c0" stop-opacity="0"/></linearGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9fb4c5" stroke-opacity=".08"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b12"/><stop offset=".58" stop-color="#101c28"/><stop offset="1" stop-color="#071017"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#00d7b0"/><stop offset="1" stop-color="#63e6ff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#00d7b0" stop-opacity=".19"/><stop offset="1" stop-color="#00d7b0" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9bb2c4" stroke-opacity=".07"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
 </defs>
-<rect width="1200" height="320" rx="14" fill="url(#bg)"/><rect width="1200" height="320" rx="14" fill="url(#grid)"/>
-<ellipse cx="940" cy="150" rx="260" ry="125" fill="#00dfbd" opacity=".10" filter="url(#glow)"/>
-<g fill="#05080d" stroke="#78909f" stroke-opacity=".28" stroke-width="2">
- <path d="M0 274V208h34v-44h28v110h30v-82h28v-52h25v134h30v-74h28v-108h28v182h30v-88h34v-58h25v146h34v-62h30v-100h26v162h30v-72h28v-42h25v114H0Z"/>
- <path d="M710 286v-82h30v-42h22v124h32v-72h28v-104h24v176h30v-98h30v-48h24v146h32v-72h28v-116h24v188h30v-88h28v-44h30v132h30v-60h28v-98h24v158h30v-82h30v-50h24v132h32v-78h28v-34h25v112Z"/>
+<rect width="1200" height="330" rx="16" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="16" fill="url(#grid)"/>
+<ellipse cx="935" cy="155" rx="310" ry="190" fill="url(#halo)" filter="url(#blur)"/>
+<g fill="none" stroke="#00d7b0" stroke-opacity=".3" stroke-width="1.5">
+  <path d="M0 260H175l30-30h110l25 25h130M770 40h100l24 24h90l28-28h188"/>
+  <path d="M0 282H125l18-18h85M875 292h80l20-20h120l20 20h85"/>
+  <path d="M790 0v75l22 22v65M1120 0v58l-20 20v62"/>
 </g>
-<g fill="none" stroke="#00e5c0" stroke-opacity=".42">
- <path d="M0 292H1200" stroke-width="2"/><path d="M650 0V320M678 0V320M706 0V320" stroke-opacity=".13" stroke-dasharray="3 9"/>
- <path d="M42 44H270M42 52H185M930 46h220M1000 54h150"/>
- <path d="M800 95h80l22 22h72m-174 18h42l18-18" stroke-opacity=".22"/>
+<g fill="#00d7b0">
+  <circle cx="175" cy="260" r="3"/><circle cx="470" cy="255" r="3"/><circle cx="770" cy="40" r="3"/><circle cx="1120" cy="140" r="3"/>
 </g>
-<g font-family="monospace">
- <text x="78" y="122" fill="#eef5f8" font-size="66" font-weight="700" letter-spacing="5">MNL-NOX</text>
- <rect x="80" y="145" width="260" height="3" fill="url(#cyan)"/>
- <text x="80" y="190" fill="#00dfbd" font-size="21" letter-spacing="3">SYSTEMS · SOFTWARE · SECURITY</text>
- <text x="80" y="230" fill="#c0ccd5" font-size="16" letter-spacing="1.5">CURIOUS BY DESIGN. PRECISE BY ENGINEERING.</text>
- <text x="80" y="266" fill="#81919e" font-size="13" letter-spacing="2">C / LINUX / OPEN SOURCE / CONTINUOUS LEARNING</text>
- <text x="1120" y="292" text-anchor="end" fill="#7b8996" font-size="12">[ BUILD · BREAK · LEARN · IMPROVE ]</text>
+<g transform="translate(850 92)" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linejoin="round" opacity=".82">
+  <path d="M0 105V0h48l64 105V0h48v105H112L48 0v105Z" opacity=".0"/>
+  <path d="M0 105V0h48l64 105V0h48v105"/>
+  <path d="M190 0h62c38 0 58 21 58 52s-20 53-58 53h-62Z"/>
+  <path d="M190 0v105M252 0l58 105" opacity=".4"/>
 </g>
-<rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#8796a5" stroke-opacity=".55"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <text x="76" y="119" fill="#eef6fb" font-size="62" font-weight="700" letter-spacing="5">MNL-NOX</text>
+  <rect x="80" y="145" width="320" height="3" rx="2" fill="url(#accent)"/>
+  <text x="80" y="190" fill="#5de8d0" font-size="19" letter-spacing="3">SYSTEMS · SOFTWARE · SECURITY</text>
+  <text x="80" y="232" fill="#c1ccd6" font-size="16" letter-spacing="1.2">ENGINEERING THROUGH BUILDING, TESTING AND RESEARCH.</text>
+  <text x="80" y="281" fill="#8295a5" font-size="12" letter-spacing="2">C / LINUX / OPEN SOURCE / CONTINUOUS LEARNING</text>
+  <text x="1120" y="300" text-anchor="end" fill="#708595" font-size="11">INDEPENDENT RESEARCH &amp; DEVELOPMENT</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="328.5" rx="15" fill="none" stroke="#8ba1b2" stroke-opacity=".38"/>
 </svg>
