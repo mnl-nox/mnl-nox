@@ -3,260 +3,299 @@
 </p>
 
 <p align="center">
-  <a href="https://mnl-nox.github.io/mnl-nox/"><img src="https://img.shields.io/badge/PORTFOLIO-00C9A7?style=for-the-badge&logo=firefoxbrowser&logoColor=07111A" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/LINKEDIN-00C9A7?style=for-the-badge&logo=linkedin&logoColor=07111A" alt="LinkedIn" /></a>
-  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-00C9A7?style=for-the-badge&logo=gmail&logoColor=07111A" alt="Email" /></a>
-  <a href="https://github.com/mnl-nox"><img src="https://img.shields.io/badge/GITHUB-00C9A7?style=for-the-badge&logo=github&logoColor=07111A" alt="GitHub" /></a>
+  <a href="https://mnl-nox.github.io/mnl-nox/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/">LinkedIn</a> ·
+  <a href="mailto:ghostnether82@gmail.com">Email</a> ·
+  <a href="https://github.com/mnl-nox">GitHub</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EARLY--CAREER%20DEVELOPER-111923?style=flat-square&labelColor=111923" alt="Early-career developer" />
-  <img src="https://img.shields.io/badge/FOCUS-SYSTEMS%20%26%20SOFTWARE-111923?style=flat-square&labelColor=111923" alt="Systems and software focus" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-111923?style=flat-square&labelColor=111923" alt="Open to collaboration" />
-</p>
-
-<h2 align="center">01 / The person behind the code</h2>
-
-<p align="center">
-  I'm Manoel, an Information Systems and Systems Analysis & Development student, and an early-career developer drawn to the layers most people never see: processes, memory, filesystems, operating systems and the boundaries between software and hardware.
-</p>
-<p align="center">
-  I turn curiosity into working software. I enjoy starting from first principles, exploring how things fail, debugging the cause and improving the implementation. My current direction is systems programming, Linux and secure software engineering.
-</p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>What drives me</h3>
-      <ul>
-        <li>Understand the mechanism, not just the API.</li>
-        <li>Build small, testable tools that solve real problems.</li>
-        <li>Make software more reliable, observable and maintainable.</li>
-        <li>Learn in public and contribute through documented projects.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Current direction</h3>
-      <ul>
-        <li>Systems programming with C and POSIX.</li>
-        <li>Linux internals, computer architecture and networking.</li>
-        <li>Testing, debugging, hardening and CI workflows.</li>
-        <li>Security research in controlled and authorized labs.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<h2 align="center">02 / Selected work</h2>
-
-<p align="center"><sub>Featured repositories · current project scope · implementation details</sub></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mnl-nox/cpu-reader">CPU Reader</a></h3>
-      <p><b>C99 · Linux · System observability</b></p>
-      <p>A local Linux observability library and toolkit. Includes CPU metrics, system telemetry, process inspection, terminal and GTK4 monitors, diagnostic reports, tests, sanitizers and Debian packaging. Public telemetry and process APIs remain in beta.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C99-00599C?style=flat-square&logo=c&logoColor=white" alt="C99" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-        <img src="https://img.shields.io/badge/GTK4-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GTK4" />
-        <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
-        <img src="https://img.shields.io/badge/BETA-946200?style=flat-square" alt="Beta" />
-      </p>
-      <p><a href="https://github.com/mnl-nox/cpu-reader/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/doc/README.md">Documentation</a> · <a href="https://github.com/mnl-nox/cpu-reader/blob/main/SECURITY.md">Security</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mnl-nox/file-manager">File Manager</a></h3>
-      <p><b>C11 · POSIX · Linux filesystem</b></p>
-      <p>A terminal file manager built to study filesystem APIs, command parsing, resource ownership and application boundaries. Includes a replaceable filesystem port, POSIX adapter, automated tests and documented security limitations. It is not a filesystem sandbox.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" alt="C11" />
-        <img src="https://img.shields.io/badge/POSIX-444444?style=flat-square&logo=linux&logoColor=white" alt="POSIX" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-        <img src="https://img.shields.io/badge/CI-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
-        <img src="https://img.shields.io/badge/MIT-168F65?style=flat-square" alt="MIT license" />
-      </p>
-      <p><a href="https://github.com/mnl-nox/file-manager/actions/workflows/ci.yml">CI</a> · <a href="https://github.com/mnl-nox/file-manager/blob/main/doc/README.md">Documentation</a> · <a href="https://github.com/mnl-nox/file-manager/blob/main/SECURITY.md">Security</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mnl-nox/simpleBash">simpleBash / Nox Shell</a></h3>
-      <p><b>C11 · Shell implementation · Linux</b></p>
-      <p>A small command interpreter written in C for studying shell fundamentals, parsing, built-ins, environment variables and process-oriented systems programming. The documented implementation includes 12 built-in commands.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" alt="C11" />
-        <img src="https://img.shields.io/badge/Assembly-555555?style=flat-square&logo=gnu&logoColor=white" alt="Assembly" />
-        <img src="https://img.shields.io/badge/GNU%20Make-555555?style=flat-square&logo=gnu&logoColor=white" alt="GNU Make" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-      </p>
-      <p><a href="https://github.com/mnl-nox/simpleBash/blob/main/doc/README.md">Project documentation</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mnl-nox/product_manager">Product Manager</a></h3>
-      <p><b>Python · Web · Desktop · Docker</b></p>
-      <p>An operational management application covering products, customers, inventory, purchasing, sales, finance and data export. Includes a web interface, desktop/PWA distribution, role-based access, JSON API and Docker Compose deployment with persistent storage.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
-        <img src="https://img.shields.io/badge/MIT-168F65?style=flat-square" alt="MIT license" />
-      </p>
-      <p><a href="https://github.com/mnl-nox/product_manager/releases">Releases</a> · <a href="https://github.com/mnl-nox/product_manager/wiki">Wiki</a> · <a href="https://github.com/mnl-nox/product_manager/blob/main/SECURITY.md">Security</a></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/mnl-nox?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-00C9A7?style=for-the-badge&logo=github&logoColor=07111A" alt="Explore all projects" /></a>
-</p>
-
-<h2 align="center">03 / Languages & technologies</h2>
-
-<p align="center"><b>Hands-on focus</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,bash,linux,debian,git,github,cmake,docker,gtk&theme=dark" alt="C, Python, Bash, Linux, Debian, Git, GitHub, CMake, Docker and GTK" />
-</p>
-
-<p align="center"><b>Web & application development</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,sqlite,postgres&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, SQLite and PostgreSQL" />
-</p>
-
-<p align="center"><b>Exploring</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,rust,go,java&theme=dark" alt="C++, C sharp, Rust, Go and Java" />
-  <br/><img src="https://img.shields.io/badge/ASSEMBLY-555555?style=flat-square&logo=gnu&logoColor=white" alt="Assembly" />
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
-
-<h2 align="center">04 / Engineering toolkit</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,debian,git,github,cmake,docker,nginx,sqlite,postgres,vim,vscode&theme=dark" alt="Linux, Debian, Git, GitHub, CMake, Docker, Nginx, SQLite, PostgreSQL, Vim and VS Code" />
+  <strong>Systems Engineering · Software Architecture · Security Research · Product Thinking</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GCC-555555?style=flat-square&logo=gnu&logoColor=white" alt="GCC" />
-  <img src="https://img.shields.io/badge/Clang-555555?style=flat-square&logo=llvm&logoColor=white" alt="Clang" />
-  <img src="https://img.shields.io/badge/GDB-555555?style=flat-square&logo=gnu&logoColor=white" alt="GDB" />
-  <img src="https://img.shields.io/badge/Valgrind-555555?style=flat-square&logo=linux&logoColor=white" alt="Valgrind" />
-  <img src="https://img.shields.io/badge/ASan%20%2F%20UBSan-555555?style=flat-square&logo=llvm&logoColor=white" alt="AddressSanitizer and UndefinedBehaviorSanitizer" />
-  <img src="https://img.shields.io/badge/strace%20%2F%20ltrace-555555?style=flat-square&logo=linux&logoColor=white" alt="strace and ltrace" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-555555?style=flat-square&logo=linux&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Ghidra-555555?style=flat-square&logo=gnu&logoColor=white" alt="Ghidra" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-555555?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-555555?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-</p>
-
-<p align="center"><sub>Stack labels describe tools used or currently studied; they are not a claim of equal proficiency. Security work is limited to owned systems, controlled labs and explicitly authorized environments.</sub></p>
-
-
-<h2 align="center">04 / Containers, virtualization & infrastructure</h2>
-
-<p align="center"><b>Container ecosystem</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" />
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white" alt="Podman" />
-  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/OCI%20Images-4169E1?style=flat-square&logo=opencontainersinitiative&logoColor=white" alt="OCI Images" />
-</p>
-
-<p align="center"><b>Virtualization & Linux environments</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/KVM-555555?style=flat-square&logo=linux&logoColor=white" alt="KVM" />
-  <img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white" alt="QEMU" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <sub>Independent learner and early-career developer building a foundation in systems and software engineering.</sub>
 </p>
 
 <p align="center">
-  <sub>Containers, virtual machines and Linux distributions for reproducible development, infrastructure experiments and isolated security labs.</sub>
+  <a href="#english">English</a> · <a href="#português">Português</a>
 </p>
 
-<h2 align="center">05 / Networking & security</h2>
+---
 
-<p align="center"><b>Networking fundamentals & protocols</b></p>
+<a id="english"></a>
+## EN / Engineering from first principles
+
+I'm Manoel, an Information Systems and Systems Analysis & Development student and an early-career developer. My work sits at the intersection of low-level programming, Linux, software architecture, security-minded engineering and practical product development.
+
+I am interested in understanding software across its full execution path: from data structures, memory and system calls to processes, filesystems, networks and user-facing applications. I use that understanding to build small, inspectable systems, investigate failure modes and improve implementation quality.
+
+My longer-term direction is hybrid: **deep technical engineering combined with research, product judgment and technology strategy**. This describes the direction of my development—not a claim of executive tenure or senior-level professional experience.
+
+### Engineering principles
+
+- **First principles:** understand the mechanisms behind abstractions, not only how to call an API.
+- **Evidence over assumption:** reproduce issues, inspect behavior, collect diagnostic data and validate fixes.
+- **Explicit trade-offs:** document constraints, design decisions, risks and known limitations.
+- **Build and verify:** prefer working implementations, automated tests and reproducible environments.
+- **Security by design:** consider trust boundaries, input handling, permissions and failure modes early.
+- **Continuous learning:** use projects as laboratories and document what the implementation actually demonstrates.
+
+### Focus areas
+
+| Area | Current direction |
+| --- | --- |
+| Systems engineering | C, POSIX interfaces, processes, memory, filesystems and Linux |
+| Software architecture | Modular design, interfaces, maintainability and technical documentation |
+| Security research | Secure development, system diagnostics and authorized laboratory testing |
+| Product engineering | Practical application design, APIs, data management and deployment |
+| Engineering operations | Git, automated checks, reproducible environments and troubleshooting |
+
+## Selected engineering work
+
+The projects below are selected because they expose different engineering concerns. Descriptions reflect their documented scope; consult each repository for current implementation details, build instructions and limitations.
+
+### [CPU Reader](https://github.com/mnl-nox/cpu-reader)
+**C99 · Linux · System observability**
+
+A Linux observability library and toolkit focused on CPU metrics, system telemetry and process inspection. The project includes terminal and GTK4 monitoring interfaces, diagnostic reports, tests, sanitizer workflows and Debian packaging. Public telemetry and process APIs are documented as beta.
+
+- Engineering themes: operating-system interfaces, data collection, observability and API design.
+- Validation: automated tests and sanitizer-oriented workflows.
+- [CI](https://github.com/mnl-nox/cpu-reader/actions/workflows/ci.yml) · [Documentation](https://github.com/mnl-nox/cpu-reader/blob/main/doc/README.md) · [Security](https://github.com/mnl-nox/cpu-reader/blob/main/SECURITY.md)
+
+### [File Manager](https://github.com/mnl-nox/file-manager)
+**C11 · POSIX · Linux filesystem**
+
+A terminal file manager used to explore filesystem APIs, command parsing, resource ownership and application boundaries. Its documented design includes a replaceable filesystem port, a POSIX adapter and automated tests. It is **not** a filesystem sandbox; its security documentation should be consulted before use in sensitive environments.
+
+- Engineering themes: filesystem operations, abstraction boundaries and resource lifecycle.
+- [CI](https://github.com/mnl-nox/file-manager/actions/workflows/ci.yml) · [Documentation](https://github.com/mnl-nox/file-manager/blob/main/doc/README.md) · [Security](https://github.com/mnl-nox/file-manager/blob/main/SECURITY.md)
+
+### [simpleBash / Nox Shell](https://github.com/mnl-nox/simpleBash)
+**C11 · Shell implementation · Linux**
+
+A small command interpreter written in C to study shell fundamentals, parsing, built-ins, environment variables and process-oriented programming. The project documentation describes 12 built-in commands.
+
+- Engineering themes: command interpretation, process interaction and systems programming.
+- [Project documentation](https://github.com/mnl-nox/simpleBash/blob/main/doc/README.md)
+
+### [Product Manager](https://github.com/mnl-nox/product_manager)
+**Python · Web · Desktop/PWA · Docker · SQLite**
+
+An operational management application covering products, customers, inventory, purchasing, sales, finance and data export. The documented scope includes a web interface, desktop/PWA distribution, role-based access control, a JSON API and Docker Compose deployment with persistent storage.
+
+- Engineering themes: application architecture, data modeling, access control and deployment.
+- [Releases](https://github.com/mnl-nox/product_manager/releases) · [Wiki](https://github.com/mnl-nox/product_manager/wiki) · [Security](https://github.com/mnl-nox/product_manager/blob/main/SECURITY.md)
+
+[Explore all repositories →](https://github.com/mnl-nox?tab=repositories)
+
+## Technical toolkit
+
+The lists below distinguish the areas I actively use or focus on from technologies I am exploring. They are not certifications, and they do not imply equal proficiency across every tool.
+
+**Hands-on focus / current study**
+
+- **Languages:** C, Python, Bash and JavaScript.
+- **Systems:** Linux, Debian, POSIX, shell environments and filesystem tooling.
+- **Build and debugging:** GCC, Clang, GNU Make, CMake, GDB, sanitizers and Valgrind.
+- **Engineering workflow:** Git, GitHub, documentation, tests and CI workflows.
+- **Application and data:** HTML, CSS, SQLite, Docker and GTK.
+
+**Additional areas under exploration**
+
+- C++, C#, Rust, Go, Java and Assembly.
+- Networking fundamentals: TCP/IP, DNS, DHCP, HTTP(S), SSH, IPv4/IPv6, VLANs and VPN concepts.
+- Diagnostics and security tooling: Wireshark, tcpdump, Nmap, Netcat, Ghidra, Burp Suite and OWASP ZAP.
+- Virtualization and infrastructure: QEMU, KVM, VirtualBox, VMware, containers and Nginx.
+
+Tools are used according to project needs. Listing a tool here does not mean that every listed technology is used in every repository.
+
+## How I approach engineering work
+
+1. **Frame the problem:** identify the user need, system boundary, constraints and failure conditions.
+2. **Inspect the environment:** examine dependencies, interfaces, runtime behavior and available evidence.
+3. **Design the smallest useful solution:** define responsibilities, data flow and error handling before adding complexity.
+4. **Implement incrementally:** keep changes reviewable and preserve existing behavior where required.
+5. **Verify:** run relevant tests, diagnostics and static or dynamic checks; record what was and was not tested.
+6. **Document:** explain setup, usage, architecture, limitations and security considerations.
+7. **Iterate:** use findings from validation to prioritize the next engineering improvement.
+
+## Security and responsible research
+
+Security is part of engineering quality, not a decorative label. My security-related learning and testing are restricted to systems I own, controlled laboratories, intentionally vulnerable environments and targets for which explicit authorization has been granted.
+
+I aim to understand defensive concepts such as attack surface, trust boundaries, least privilege, input validation, dependency risk, secure configuration, logging and incident diagnosis. I do not present tool familiarity as proof of professional penetration-testing experience.
+
+## Documentation and repository structure
+
+This repository also contains the portfolio website and supporting material. The website is a separate static project; this README is the technical profile and project index.
+
+- `docs/` — architecture, security and analytics documentation.
+- `scripts/` — site validation and reporting utilities.
+- `assets/` — visual assets and website resources.
+- `.github/workflows/` — repository automation and Pages workflow.
+
+For implementation-specific claims, the linked project repositories and their documentation are the source of truth.
+
+## GitHub activity
+
 <p align="center">
-  <img src="https://img.shields.io/badge/TCP%2FIP-0078D4?style=flat-square&logo=cisco&logoColor=white" alt="TCP/IP" />
-  <img src="https://img.shields.io/badge/DNS-00599C?style=flat-square&logo=cloudflare&logoColor=white" alt="DNS" />
-  <img src="https://img.shields.io/badge/DHCP-4169E1?style=flat-square" alt="DHCP" />
-  <img src="https://img.shields.io/badge/HTTP%20%2F%20HTTPS-00A884?style=flat-square&logo=letsencrypt&logoColor=white" alt="HTTP and HTTPS" />
-  <img src="https://img.shields.io/badge/SSH-222222?style=flat-square&logo=openssh&logoColor=white" alt="SSH" />
-  <img src="https://img.shields.io/badge/VLAN-555555?style=flat-square&logo=cisco&logoColor=white" alt="VLAN" />
-  <img src="https://img.shields.io/badge/VPN-555555?style=flat-square&logo=wireguard&logoColor=white" alt="VPN" />
-  <img src="https://img.shields.io/badge/IPv4%20%2F%20IPv6-1679A7?style=flat-square" alt="IPv4 and IPv6" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&title_color=00C9A7&text_color=c9d1d9" alt="Most used languages in public repositories" />
 </p>
-
-<p align="center"><b>Network analysis, diagnostics & security tools</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=linux&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/tcpdump-555555?style=flat-square&logo=linux&logoColor=white" alt="tcpdump" />
-  <img src="https://img.shields.io/badge/Netcat-555555?style=flat-square&logo=linux&logoColor=white" alt="Netcat" />
-  <img src="https://img.shields.io/badge/Traceroute-555555?style=flat-square&logo=linux&logoColor=white" alt="Traceroute" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-555555?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-555555?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-  <img src="https://img.shields.io/badge/Ghidra-555555?style=flat-square&logo=gnu&logoColor=white" alt="Ghidra" />
-</p>
-
-<p align="center"><sub>Areas of study: packet capture and analysis, service discovery, name resolution, routing, firewall policy, segmentation, web security and vulnerability assessment. Testing is restricted to owned systems, controlled labs and explicitly authorized targets.</sub></p>
-
-<h2 align="center">06 / Infrastructure & engineering practices</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Git- F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/CI%2FCD-222222?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
-  <img src="https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux CLI" />
-  <img src="https://img.shields.io/badge/Shell%20Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell scripting" />
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" alt="YAML" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/SSH%20%2F%20TLS-555555?style=flat-square&logo=linux&logoColor=white" alt="SSH and TLS" />
-</p>
-
-<p align="center"><sub>Engineering practices: reproducible environments, service isolation, configuration management, logging, troubleshooting, automated checks and secure-by-default workflows.</sub></p>
-
-
-<h2 align="center">07 / GitHub activity</h2>
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <b>Most Used Languages</b><br/><br/>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&title_color=00C9A7&text_color=c9d1d9" alt="Most used languages in public repositories" />
-    </td>
-    <td align="center" width="50%">
-      <b>Contribution Streak</b><br/><br/>
-      <img src="https://streak-stats.demolab.com/?user=mnl-nox&theme=transparent&hide_border=true&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mnl-nox&show_icons=true&hide_border=true&theme=transparent&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9&include_all_commits=true" alt="GitHub profile statistics" />
 </p>
 
+<sub>These metrics are generated by third-party services and may be delayed or unavailable. Repository language distribution is not a measure of proficiency.</sub>
+
+## Connect
+
+I welcome thoughtful technical discussions, open-source collaboration, code review and opportunities to contribute to useful software—especially in systems, Linux, developer tooling and software engineering.
+
+- [GitHub](https://github.com/mnl-nox)
+- [LinkedIn](https://www.linkedin.com/in/manoel-e-s-s-042691426/)
+- [Email](mailto:ghostnether82@gmail.com)
+- [Portfolio website](https://mnl-nox.github.io/mnl-nox/)
+
+---
+
+<a id="português"></a>
+## PT / Engenharia a partir dos fundamentos
+
+Sou Manoel, estudante de Sistemas de Informação e Análise e Desenvolvimento de Sistemas, e desenvolvedor em início de carreira. Meu trabalho se concentra na interseção entre programação de baixo nível, Linux, arquitetura de software, engenharia orientada à segurança e desenvolvimento de produtos práticos.
+
+Tenho interesse em compreender o caminho completo de execução do software: estruturas de dados, memória e chamadas de sistema até processos, sistemas de arquivos, redes e aplicações. Uso esse conhecimento para construir sistemas pequenos e inspecionáveis, investigar modos de falha e melhorar a qualidade das implementações.
+
+Minha direção de longo prazo é híbrida: **engenharia técnica aprofundada combinada com pesquisa, visão de produto e estratégia tecnológica**. Isso representa uma direção de desenvolvimento profissional — não uma alegação de experiência executiva ou senioridade profissional.
+
+### Princípios de engenharia
+
+- **Primeiros princípios:** compreender os mecanismos por trás das abstrações, não apenas utilizar APIs.
+- **Evidência antes de suposição:** reproduzir problemas, inspecionar comportamentos, coletar dados e validar correções.
+- **Trade-offs explícitos:** documentar restrições, decisões de projeto, riscos e limitações conhecidas.
+- **Construir e verificar:** priorizar implementações funcionais, testes automatizados e ambientes reproduzíveis.
+- **Segurança desde o projeto:** considerar limites de confiança, entradas, permissões e modos de falha desde o início.
+- **Aprendizado contínuo:** utilizar projetos como laboratórios e documentar o que cada implementação realmente demonstra.
+
+### Áreas de foco
+
+| Área | Direção atual |
+| --- | --- |
+| Engenharia de sistemas | C, interfaces POSIX, processos, memória, sistemas de arquivos e Linux |
+| Arquitetura de software | Design modular, interfaces, manutenibilidade e documentação técnica |
+| Pesquisa em segurança | Desenvolvimento seguro, diagnóstico de sistemas e testes em laboratórios autorizados |
+| Engenharia de produto | Aplicações práticas, APIs, gerenciamento de dados e implantação |
+| Operações de engenharia | Git, verificações automatizadas, ambientes reproduzíveis e troubleshooting |
+
+## Projetos de engenharia em destaque
+
+Os projetos abaixo foram selecionados por abordarem diferentes problemas de engenharia. As descrições refletem o escopo documentado; consulte cada repositório para obter instruções atuais de compilação, execução e limitações.
+
+### [CPU Reader](https://github.com/mnl-nox/cpu-reader)
+**C99 · Linux · Observabilidade de sistemas**
+
+Biblioteca e conjunto de ferramentas de observabilidade local para Linux, com foco em métricas de CPU, telemetria do sistema e inspeção de processos. O projeto inclui interfaces de monitoramento em terminal e GTK4, relatórios de diagnóstico, testes, fluxos com sanitizers e empacotamento Debian. As APIs públicas de telemetria e processos estão documentadas como beta.
+
+- Temas de engenharia: interfaces do sistema operacional, coleta de dados, observabilidade e design de APIs.
+- Validação: testes automatizados e fluxos orientados a sanitizers.
+- [CI](https://github.com/mnl-nox/cpu-reader/actions/workflows/ci.yml) · [Documentação](https://github.com/mnl-nox/cpu-reader/blob/main/doc/README.md) · [Segurança](https://github.com/mnl-nox/cpu-reader/blob/main/SECURITY.md)
+
+### [File Manager](https://github.com/mnl-nox/file-manager)
+**C11 · POSIX · Sistema de arquivos Linux**
+
+Gerenciador de arquivos em terminal desenvolvido para explorar APIs de filesystem, parsing de comandos, propriedade de recursos e limites da aplicação. O design documentado inclui uma interface substituível para o filesystem, um adaptador POSIX e testes automatizados. **Não é um sandbox de sistema de arquivos**; consulte a documentação de segurança antes de utilizá-lo em ambientes sensíveis.
+
+- Temas de engenharia: operações de filesystem, limites de abstração e ciclo de vida de recursos.
+- [CI](https://github.com/mnl-nox/file-manager/actions/workflows/ci.yml) · [Documentação](https://github.com/mnl-nox/file-manager/blob/main/doc/README.md) · [Segurança](https://github.com/mnl-nox/file-manager/blob/main/SECURITY.md)
+
+### [simpleBash / Nox Shell](https://github.com/mnl-nox/simpleBash)
+**C11 · Implementação de shell · Linux**
+
+Interpretador de comandos compacto, escrito em C, para estudar fundamentos de shell, parsing, comandos internos, variáveis de ambiente e programação orientada a processos. A documentação do projeto descreve 12 comandos internos.
+
+- Temas de engenharia: interpretação de comandos, interação com processos e programação de sistemas.
+- [Documentação do projeto](https://github.com/mnl-nox/simpleBash/blob/main/doc/README.md)
+
+### [Product Manager](https://github.com/mnl-nox/product_manager)
+**Python · Web · Desktop/PWA · Docker · SQLite**
+
+Aplicação de gestão operacional que abrange produtos, clientes, estoque, compras, vendas, finanças e exportação de dados. O escopo documentado inclui interface web, distribuição desktop/PWA, controle de acesso baseado em papéis, API JSON e implantação com Docker Compose e armazenamento persistente.
+
+- Temas de engenharia: arquitetura de aplicações, modelagem de dados, controle de acesso e implantação.
+- [Releases](https://github.com/mnl-nox/product_manager/releases) · [Wiki](https://github.com/mnl-nox/product_manager/wiki) · [Segurança](https://github.com/mnl-nox/product_manager/blob/main/SECURITY.md)
+
+[Explorar todos os repositórios →](https://github.com/mnl-nox?tab=repositories)
+
+## Ferramentas e tecnologias
+
+As listas distinguem as áreas de uso e foco atual das tecnologias em exploração. Elas não representam certificações nem indicam proficiência equivalente em todas as ferramentas.
+
+**Foco prático / estudo atual**
+
+- **Linguagens:** C, Python, Bash e JavaScript.
+- **Sistemas:** Linux, Debian, POSIX, ambientes shell e ferramentas de filesystem.
+- **Build e depuração:** GCC, Clang, GNU Make, CMake, GDB, sanitizers e Valgrind.
+- **Fluxo de engenharia:** Git, GitHub, documentação, testes e CI.
+- **Aplicações e dados:** HTML, CSS, SQLite, Docker e GTK.
+
+**Outras áreas em exploração**
+
+- C++, C#, Rust, Go, Java e Assembly.
+- Fundamentos de redes: TCP/IP, DNS, DHCP, HTTP(S), SSH, IPv4/IPv6, VLANs e conceitos de VPN.
+- Diagnóstico e segurança: Wireshark, tcpdump, Nmap, Netcat, Ghidra, Burp Suite e OWASP ZAP.
+- Virtualização e infraestrutura: QEMU, KVM, VirtualBox, VMware, containers e Nginx.
+
+As ferramentas são utilizadas conforme a necessidade de cada projeto. A presença de uma tecnologia nesta lista não significa que ela seja utilizada em todos os repositórios.
+
+## Como conduzo o trabalho de engenharia
+
+1. **Definir o problema:** identificar a necessidade, os limites do sistema, as restrições e as condições de falha.
+2. **Inspecionar o ambiente:** examinar dependências, interfaces, comportamento em execução e evidências disponíveis.
+3. **Projetar a menor solução útil:** definir responsabilidades, fluxo de dados e tratamento de erros antes de adicionar complexidade.
+4. **Implementar incrementalmente:** manter mudanças revisáveis e preservar o comportamento existente quando necessário.
+5. **Verificar:** executar testes, diagnósticos e verificações estáticas ou dinâmicas; registrar o que foi e o que não foi testado.
+6. **Documentar:** explicar instalação, uso, arquitetura, limitações e considerações de segurança.
+7. **Iterar:** utilizar os resultados da validação para priorizar a próxima melhoria.
+
+## Segurança e pesquisa responsável
+
+Segurança faz parte da qualidade de engenharia; não é um rótulo decorativo. Meus estudos e testes relacionados à segurança são restritos a sistemas próprios, laboratórios controlados, ambientes intencionalmente vulneráveis e alvos para os quais exista autorização explícita.
+
+Busco compreender conceitos defensivos como superfície de ataque, limites de confiança, privilégio mínimo, validação de entradas, riscos de dependências, configuração segura, logging e diagnóstico de incidentes. Familiaridade com ferramentas não é apresentada como prova de experiência profissional em pentest.
+
+## Documentação e estrutura do repositório
+
+Este repositório também contém o site do portfólio e materiais de apoio. O site é um projeto estático separado; este README funciona como perfil técnico e índice dos projetos.
+
+- `docs/` — documentação de arquitetura, segurança e analytics.
+- `scripts/` — utilitários de validação e relatórios do site.
+- `assets/` — recursos visuais e arquivos do website.
+- `.github/workflows/` — automações do repositório e workflow do Pages.
+
+Para afirmações específicas sobre implementação, os repositórios dos projetos e suas documentações são a fonte de referência.
+
+## Atividade no GitHub
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mnl-nox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" alt="GitHub profile trophies" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnl-nox&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&title_color=00C9A7&text_color=c9d1d9" alt="Linguagens mais utilizadas nos repositórios públicos" />
 </p>
 
-<p align="center"><sub>GitHub metrics are generated by external services and may be delayed. Language share reflects public repository code volume, not skill level.</sub></p>
-
-<h2 align="center">06 / Let's build something</h2>
-
 <p align="center">
-  I'm interested in learning from strong engineering teams, contributing to useful products and taking on challenging junior-level opportunities in software and systems engineering.
+  <img src="https://github-readme-stats.vercel.app/api?username=mnl-nox&show_icons=true&hide_border=true&theme=transparent&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9&include_all_commits=true" alt="Estatísticas do perfil GitHub" />
 </p>
-<p align="center">
-  <a href="mailto:ghostnether82@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-00C9A7?style=for-the-badge&logo=gmail&logoColor=07111A" alt="Contact me" /></a>
-  <a href="https://www.linkedin.com/in/manoel-e-s-s-042691426/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-1B75BB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-</p>
+
+<sub>Estas métricas são geradas por serviços externos e podem apresentar atrasos ou indisponibilidade. A distribuição de linguagens dos repositórios não mede proficiência.</sub>
+
+## Contato
+
+Tenho interesse em discussões técnicas consistentes, colaboração open source, revisão de código e oportunidades para contribuir com software útil — especialmente em sistemas, Linux, ferramentas para desenvolvedores e engenharia de software.
+
+- [GitHub](https://github.com/mnl-nox)
+- [LinkedIn](https://www.linkedin.com/in/manoel-e-s-s-042691426/)
+- [E-mail](mailto:ghostnether82@gmail.com)
+- [Site do portfólio](https://mnl-nox.github.io/mnl-nox/)
 
 <p align="center">
   <img src="./assets/img/nox-terminal-footer.svg" width="100%" alt="MNL-NOX — build, break, learn, improve" />
